@@ -1,5 +1,6 @@
 {
   "name": "osusu",
+  "author": ["Saidu Bundu-Kamara", "Christex Foundation Engineering Team"],
   "scripts": {
     "anchor": "cd anchor && anchor",
     "anchor-build": "cd anchor && anchor build",
