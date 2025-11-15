@@ -31,7 +31,7 @@ This dApp contains:
 
 ### Prerequisites
 
-- Node.js 16+ and pnpm installed
+- Node.js 16+ and npm installed
 - Solana CLI tools installed ([Installation Guide](https://docs.solana.com/cli/install-solana-cli-tools))
 - Anchor framework installed ([Installation Guide](https://www.anchor-lang.com/docs/installation))
 - A Solana wallet with devnet SOL
@@ -43,14 +43,14 @@ Clone the repository and install dependencies:
 ```shell
 git clone <repository-url>
 cd osusu
-pnpm install
+npm install
 ```
 
 ### Quick Start
 
 1. **Build the Solana program:**
    ```shell
-   pnpm anchor-build
+   npm anchor-build
    ```
 
 2. **Deploy to Devnet:**
@@ -60,7 +60,7 @@ pnpm install
 
 3. **Start the frontend:**
    ```shell
-   pnpm dev
+   npm dev
    ```
 
 4. **Open your browser:**
@@ -94,7 +94,7 @@ This is a Solana program written in Rust using the Anchor framework.
 #### Commands
 
 You can use any normal anchor commands. Either move to the `anchor` directory and run the `anchor` command or prefix the
-command with `pnpm`, eg: `pnpm anchor`.
+command with `npm`, eg: `npm anchor`.
 
 #### Sync the program id:
 
@@ -104,31 +104,31 @@ Anchor config file and update the `declare_id!` macro in the `./src/lib.rs` file
 You will manually need to update the constant in `anchor/lib/counter-exports.ts` to match the new program id.
 
 ```shell
-pnpm anchor keys sync
+npm anchor keys sync
 ```
 
 #### Build the program:
 
 ```shell
-pnpm anchor-build
+npm anchor-build
 ```
 
 #### Start the test validator with the program deployed:
 
 ```shell
-pnpm anchor-localnet
+npm anchor-localnet
 ```
 
 #### Run the tests
 
 ```shell
-pnpm anchor-test
+npm anchor-test
 ```
 
 #### Deploy to Devnet
 
 ```shell
-pnpm anchor deploy --provider.cluster devnet
+npm anchor deploy --provider.cluster devnet
 ```
 
 ### web
@@ -140,13 +140,13 @@ This is a React app that uses the Anchor generated client to interact with the S
 Start the web app
 
 ```shell
-pnpm dev
+npm dev
 ```
 
 Build the web app
 
 ```shell
-pnpm build
+npm build
 ```
 
 ## 🏗️ Implementation Phases
